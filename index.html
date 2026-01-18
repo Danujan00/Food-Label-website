@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food Label Creation Order</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+    .container {
+      max-width: 600px;
+      background: #fff;
+      padding: 20px;
+      margin: auto;
+      border-radius: 8px;
+    }
+    h2 {
+      text-align: center;
+    }
+    label {
+      font-weight: bold;
+      margin-top: 10px;
+      display: block;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px;
+      width: 100%;
+      background: #2c7be5;
+      color: white;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h2>Food Label Creation Order</h2>
+
+    <form action="https://formsubmit.co/tmlnilavan00@gmail.com" method="POST">
+
+      <label>Business Name</label>
+      <input type="text" name="business_name" required>
+
+      <label>Contact Name</label>
+      <input type="text" name="contact_name" required>
+
+      <label>Email / WhatsApp</label>
+      <input type="text" name="contact" required>
+
+      <label>Product Name</label>
+      <input type="text" name="product_name" required>
+
+      <label>Ingredients (with percentages if possible)</label>
+      <textarea name="ingredients" rows="4" required></textarea>
+
+      <label>Net Weight / Volume</label>
+      <input type="text" name="net_weight" required>
+
+      <label>Any Allergens?</label>
+      <input type="text" name="allergens" placeholder="Milk, nuts, soy, none">
+
+      <label>Claims Needed</label>
+      <select name="claims">
+        <option>No claims</option>
+        <option>No preservatives</option>
+        <option>No artificial colors</option>
+        <option>Sugar free</option>
+      </select>
+
+      <label>Label Language</label>
+      <select name="language">
+        <option>English</option>
+        <option>Sinhala</option>
+        <option>Tamil</option>
+        <option>All three</option>
+      </select>
+
+      <label>Additional Notes</label>
+      <textarea name="notes" rows="3"></textarea>
+
+      <button type="submit">Submit Order</button>
+
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="New Food Label Order">
+    </form>
+  </div>
+</body>
+</html>
